@@ -1,0 +1,419 @@
+*{
+    margin:0;
+    padding:0;
+}
+body {
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    width:100%;
+    height:10vh;
+    display:flex;
+    justify-content:space-between;
+    padding:0 40px;
+    background-position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.2);
+    backdrop-filter:blur(5px);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+    gap: 10px;
+}
+.bars{
+    display: flex;
+    align-items: center;
+    font-size:25px;
+    font-weight: bolder;
+    color: white;
+    gap: 10px;
+    
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:10px 35px;
+    
+}
+nav ul li a{
+    color:rgb(0, 0, 0);
+    font-size:14px;
+    letter-spacing:1px;
+    font-size:small;
+    text-decoration: none;
+    align-items:right;
+    list-style:none;
+}
+.head1{
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.hero{
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-image:url(coverpage.jpg.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  padding: clamp(20px, 5vw, 80px);
+}
+
+.hero-content{
+  position: relative;
+  z-index: 2;
+  color: white;
+  width: min(100%, 700px);
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.55);
+}
+.company{
+    font-family:"BBH Bartle";
+}
+.description{
+    font-family: "Fugaz One";
+    padding-left: 50px;
+}
+
+.aboutus{
+    background-image: url(About.jpg);
+    background-position:center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size:cover;
+    min-height:100vh;
+    padding-bottom:40px;
+    
+}
+.container {
+  position: relative;
+  width: 50%;
+}
+
+.image{
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: 0.9s ease;
+    backface-visibility: hidden; 
+    border-radius: 30px;
+    transition: transform 0.3s ease;
+    box-shadow: 2px 0px 5px 0px rgba(255, 255, 255, 0.5);
+}
+.middle {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+    padding-top:180px;
+}
+
+.container:hover .image {
+     opacity: 0.3;
+}
+
+.container:hover .middle {
+    opacity: 0.8;
+}
+.image:hover{
+	transform: scale(0.95);
+}
+.text{
+    color: white;
+}
+.image2{
+    opacity: 1;
+    display: block;
+    height: auto;
+    width: 100%;
+    border-radius: 30px;
+    transition: 0.9s ease;
+    backface-visibility: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 2px 0px 5px 0px rgba(255, 255, 255, 0.5);
+    padding-top: 30px;
+}
+
+.container:hover .image2 {
+     opacity: 0.5;
+}
+.image2:hover{
+	transform: scale(0.95);
+}
+.para1{
+    justify-content: center;
+    padding-left: 10px;
+    line-height: 25px;
+}
+.RSeries1{
+    list-style: none;
+    color: white;
+    padding: 5px;
+    padding-top: 30px;
+    font-size: medium;
+}
+.RSeries2 ul li{
+    list-style: none;
+    color: white;
+    padding-top: 20px;
+    font-size: medium;
+    margin-left: -20px;
+    line-height: 25px;
+}
+.bolding{
+    font-size: medium
+}
+
+/* GALLERY */
+
+.gallery{
+	min-height: auto;
+    padding: 40px 0;
+	background: url(pexels-splitshire-1526.jpg);
+	position: relative;
+    background-attachment: fixed;
+    background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.masonry-gallery{
+  column-count: 3;
+  column-gap: 18px;
+  padding: 20px;
+}
+.gallery-item{
+  break-inside: avoid;
+  margin-bottom: 18px;
+  transition: transform 0.3s ease;
+  border-radius: 30px;
+  padding: 10px;
+  overflow: hidden;
+  box-shadow: 2px 0px 5px 0px rgba(255, 255, 255, 0.5);
+}
+
+.gallery-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 25px;
+}
+.gallery-item:hover{
+	transform: scale(0.95);
+}
+
+.gallery-item.short{
+  height: 250px;
+}
+.gallery-item.medium{
+  height: 320px;
+}
+.gallery-item.tall{
+  height: 590px;
+}
+
+/* 
+.gallery{
+    background-image: url(pexels-splitshire-1526.jpg);
+    background-position:center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.gimg{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    display:block;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 1px 0px 1px 0px rgba(255, 255, 255, 0.5);
+    margin-bottom: 15px;
+}
+.galley{
+    transition: transform 0.5s ease;
+}
+.galley:hover{
+    transform: scale(0.95);
+} */
+
+
+/* VEHICLES */
+
+.vehicles{
+    background: url(pexels-splitshire-1526.jpg);
+    background-position:center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.para3{
+    padding-top: 10px;
+    padding-left: 15px;
+    color: white;  
+}
+
+.image3{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    box-shadow: 3px 10px 10px 0px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.image3:hover{
+	transform: scale(0.97);
+}
+
+.vehicle-menu{
+    list-style: none;
+    padding-top: 20px;
+}
+/* DROPDOWNS */
+
+.dropdown{
+    margin-bottom: 20px;
+}
+
+.dropdown button{
+    border-radius: 12px;
+    font-weight: bold;
+    padding: 12px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border: none;
+    transition: 0.3s;
+}
+
+.dropdown button:hover{
+    background: rgb(58,186,237);
+    color: black;
+}
+
+.dropdown-menu{
+    background: rgba(0,0,0,0.95);
+    border-radius: 12px;
+    border: none;
+    padding: 10px 0;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.dropdown-item{
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    transition: 0.5s;
+    font-size: 14px;
+}
+
+.dropdown-item:hover{
+    background: rgb(58,186,237);
+    color: black !important;
+}
+
+/* SCROLLBAR */
+
+.dropdown-menu::-webkit-scrollbar{
+    width: 6px;
+}
+
+.dropdown-menu::-webkit-scrollbar-thumb{
+    background: rgb(58,186,237);
+    border-radius: 10px;
+}
+@media(max-width:992px){
+    .dropdown{
+        margin-bottom: 15px;
+    }
+    .image3{
+        height: 300px;
+        margin-top: 20px;
+    }
+}
+
+@media(max-width:576px){
+    .head{
+        font-size: 28px;
+    }
+    .para3{
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .dropdown button{
+        font-size: 14px;
+    }
+}
+
+p1{
+    font-weight:bolder;
+    font-size: medium;
+}
+
+
+/* contact page */
+.formss{
+    justify-content: center;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    font-weight: bold;
+    padding: 50px;
+}
+.contacting{
+    display: inline-block;
+    border: 3px solid rgb(0, 0, 0);
+    background:linear-gradient(rgb(199, 198, 198),rgb(45, 44, 44));
+    padding: 100px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 3px 0px rgb(0, 0, 0,0.5);
+}
+.finput,.linput,.einput ,.minput ,.textarea{
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid black;
+}
+.submit{
+    margin-top: 30px;
+    border: none;
+    color: rgb(0, 0, 0);
+    border-radius :10px;
+    padding: 5px;
+}
+button:hover{
+    background-color: rgb(57, 66, 233);
+}
+.c1{
+    background:url(pexels-allecgomes-8961886.jpg) ;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed;
+}
+.row{
+    margin:0 !important;
+}
+.col-12,
+.col-sm-6,
+.col-lg-3,
+.col-lg-4,
+.col-lg-8{
+    padding: 10px !important;
+}

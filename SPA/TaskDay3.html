@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="test"></p>
+    <script>
+
+        //nor//arrow//
+        const person ={
+            name : "Hemanth",
+            normalFunction: function(){
+                console.log(this.name);
+            },
+            nor: function(){
+                const arrowFunction=() => {
+                console.log(this.name);
+            }
+            arrowFunction();
+            }
+              
+        };
+        person.normalFunction();
+        person.nor();
+        
+        //outer//inner//
+        function outer(a){
+            function inner(b){
+                return(a+b);
+            }
+            return inner;
+        }
+        const res=outer(10);
+        console.log(res(20));
+
+        //bind//
+        const b1={
+            college:"Ideal"
+        }
+        function recall(){
+            return "I am from "+this.college;
+
+        }
+        const hem=recall.bind(b1); 
+        document.getElementById("test").innerHTML=hem();
+    </script> 
+</body>
+</html>

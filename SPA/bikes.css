@@ -1,0 +1,164 @@
+html{
+   scroll-behavior:auto;
+}
+.C2{
+  width:95%;
+  height:85vh;
+  background:linear-gradient(rgb(129, 119, 119),rgb(47, 47, 56));
+  display:flex;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* LEFT SIDE */
+
+.left{
+  padding:30px 30px;
+  padding-top: 100px;
+  border-right:2px solid #ddd;
+}
+
+.item{
+  margin-bottom:50px;
+}
+
+.item a{
+  text-decoration:none;
+  color:white;
+  font-size:30px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  transition:0.5s;
+}
+
+.item a:hover{
+  transform:translatex(20px);
+}
+
+.item i{
+  font-size:35px;
+}
+
+/* RIGHT SIDE */
+
+.right{
+  width:70%;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  padding:30px;
+}
+
+/* CONTENT */
+
+.content{
+  position:absolute;
+  top:100px;
+  left:0;
+  width:100%;
+
+  text-align:center;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(30px);
+  transition:0.5s;
+}
+.content img{
+  width:auto;
+  height:300px;
+  object-fit:cover;
+  border-radius:15px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.5);
+  scroll-margin-top: 200px;
+}
+
+.content h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.content p{
+  font-size:22px;
+  line-height:1.6;
+  color:blanchedalmond;
+}
+
+.content:target{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+  z-index:2;
+}
+
+.default{
+  opacity:1;
+  visibility:visible;
+}
+.right:has(.content:target) .default{
+  opacity:0;
+  visibility:hidden;
+}
+
+
+.B1{
+  color:rgb(220, 65, 65);
+}
+
+.B2{
+  color:rgb(159, 219, 159);
+}
+
+.B3{
+  color:rgb(255, 255, 255);
+}
+
+.B4{
+  color:rgb(126, 148, 197);
+}
+.B5{
+  color:#1eaf8d;
+
+}
+
+@media(max-width:900px){
+
+  .C2{
+    flex-direction:column;
+    height:100vh;
+  }
+
+  .left{
+    width:100%;
+    border-right:none;
+    border-bottom:2px solid #ddd;
+  }
+
+  .right{
+    width:100%;
+    min-height:650px;
+  }
+
+  .content{
+    width:90%;
+  }
+
+  .content img{
+    width:260px;
+    height:180px;
+  }
+
+  .content h1{
+    font-size:38px;
+  }
+
+  .content p{
+    font-size:18px;
+  }
+
+  .item a{
+    font-size:22px;
+  }
+}
